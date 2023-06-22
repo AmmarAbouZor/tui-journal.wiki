@@ -1,5 +1,3 @@
-Note: This still a work in progress
-
 # TUI-Journal
 
 Welcome to the wiki for the TUI-Journal app! 
