@@ -28,6 +28,7 @@ This keybindings are valid while the journals list is in focus
 | e | Edit_new_journal | Open entry dialog to edit the current journal entry|
 | d, delete | Delete_journal | Delete current journal entry if any |
 | f | Open_filter | Open filter popup for journals |
+| u | Fuzzy_find | Open fuzzy find popup for journals |
 | x | Reset_filter | Reset the applied filter on journals |
 | v | Enter_multi_select | Enter multi select mode for journals |
 | > | Export_journal_content | Export current journal content |
