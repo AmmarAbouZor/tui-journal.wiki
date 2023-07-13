@@ -12,6 +12,8 @@ The TUI Journal app provides several features to help you write and manage your 
 
 1. **Advanced Search Functionality:** Utilize the search functions to find specific journals based on their titles and content, enabling quick retrieval of relevant information.
 
+1. **Fuzzy Finder for Journals:** Quickly locate journals using the fuzzy finder feature, which provides a convenient and efficient way to search for entries based on partial or misspelled keywords.
+
 1. **Multi-Select Mode:** Efficiently manage multiple journals at once using the multi-select mode, granting you control over various entries simultaneously.
 
 1. **Export and Import Functionality:** Seamlessly export and import journals between different back-end files, enabling easy sharing and transfer of journal entries.
