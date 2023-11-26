@@ -30,8 +30,9 @@ This keybindings are valid while the journals list is in focus
 | f | Open_filter | Open filter popup for journals |
 | u | Fuzzy_find | Open fuzzy find popup for journals |
 | x | Reset_filter | Reset the applied filter on journals |
-| v | Enter_multi_select | Enter multi select mode for journals |
+| v | Enter_multi_select | Enter multi select mode for journals when journals list is in focus |
 | > | Export_journal_content | Export current journal content |
+| v | Toggle_editor_visual_mode | Toggle Editor Visual(Select) Mode when editor is in focus |
 
 
 ## Editor Keybindings
@@ -40,6 +41,7 @@ The Editor in the TUI-Journal app has two modes:
 
 - Normal Mode: Use VIM keybindings to navigate the text and enter Edit Mode (i, I, a, A, o, O) besides the global keybindings.
 - Edit Mode: Utilize Emacs keybindings to edit and navigate the text.
+- Visual-Mode: Like the visual mode in VIM to select, delete and yank text with extra vim keybindings (d, y, c)
 
 Feel free to adjust or expand on the information as needed. Let me know if there's anything else I can assist you with!
 
