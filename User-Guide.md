@@ -19,6 +19,7 @@ The TUI Journal app provides the following command line arguments and commands:
 
 - `print-config` (aliases: `pc`): Prints the current settings, including the paths for the backend files.
 - `import-journals` (aliases: `imj`): Imports journals from the given transfer JSON file to the current backend file.
+- `assign-priority` (aliases: `ap`): Assign priority for all the entires with empty priority field.
 - `help`: Prints the help message or the help of the given subcommand(s).
 
 
@@ -33,7 +34,8 @@ The Journals List displays a list of your journal entries. You can navigate thro
 - **Select Journal**: Use the arrow keys or `j`/`k` to navigate and select a journal entry.
 - **Create Journal**: Press `n` to create a new journal entry.
 - **Delete Journal**: Press `d` to delete the selected journal entry.
-- **Filter Journals**: Press `/` to activate the filter and enter keywords to search for specific journals.
+- **Filter Journals**: Press `f` to activate the filter and enter keywords to search for specific journals.
+- **Sort Journals**: Press `o` open sort options for the journals. Available options are: Date, Priority and Title.
 
 ### Built-in Editor
 
@@ -73,6 +75,17 @@ You can specify whether all the filter criteria should be met or if any of them 
 The app will display the filtered journals based on your specified criteria. You can navigate through the filtered journals using the arrow keys.
 
 
+## Sort Options
+
+The TUI Journal app allows you to sort your journals based on specific criteria. The available sort criteria are as follows:
+
+- **Date**: Sort journals according to their date.
+- **Priority**: Sort journals according to their priority.
+- **Title**: Sort journals alphabetically according to their title.
+
+You can specify whether sorting should be done in ascending or descending order. You can choose multi sort criteria which will be applied in the given order. 
+
+
 ## Export and Import
 
 The TUI Journal app provides functionality for exporting and importing journals. Here are the available commands:
@@ -87,3 +100,8 @@ The TUI Journal app supports multi-selection mode, which allows you to perform a
 
 - **Enter Multi-Selection Mode**: Press `m` to enter multi-selection mode. Use the arrow keys to navigate and select multiple journals.
 - **Perform Actions on Selected Journals**: Once you have selected the desired journals, you can perform actions such as deletion or export on the selected journals.
+
+## Full-Screen Mode
+
+Full-Screen mode let one control only to take the whole view. In Full-Screen mode you still can switch between the active control with the normal keybindings.
+To Toggle Full-Screen mode use the keybinding `Ctrl-f`

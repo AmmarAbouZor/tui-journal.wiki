@@ -14,6 +14,7 @@ All keybindings can be accessed within the app by pressing the `?` key. Below ar
 | s , <Ctrl-s> | Save | Save changes on journal content |
 | <Ctrl-r> | Reload_all | Reload all entries |
 | y, <Ctrl-y> | Edit_in_external_editor | Edit current journal content in external editor |
+| <Ctrl-f> | Toggle_full_screen_mode | Maximize the currently selected view |
 
 
 ## Journals List Keybindings
@@ -33,6 +34,11 @@ This keybindings are valid while the journals list is in focus
 | v | Enter_multi_select | Enter multi select mode for journals when journals list is in focus |
 | > | Export_journal_content | Export current journal content |
 | v | Toggle_editor_visual_mode | Toggle Editor Visual(Select) Mode when editor is in focus |
+| o | Open_sort_options | Open sort popup to set the sorting options of the journals |
+| Home | Go_to_top | Go to the top entry in the journals' list |
+| End | Go_to_bottom | Go to the bottom entry in the journals' list |
+| Page-Up | Page_up_journals | Go one page up in the journals' list |
+| Page-Down | Page_down_journals | Go one page down in the journals' list |
 
 
 ## Editor Keybindings
@@ -43,7 +49,11 @@ The Editor in the TUI-Journal app has two modes:
 - Edit Mode: Utilize Emacs keybindings to edit and navigate the text.
 - Visual-Mode: Like the visual mode in VIM to select, delete and yank text with extra vim keybindings (d, y, c)
 
-Feel free to adjust or expand on the information as needed. Let me know if there's anything else I can assist you with!
+| Key    | Command       | Description                               |
+|--------|---------------|-------------------------------------------|
+| <Ctrl-v> | Copy_to_OS_clipboard | Copy selection to operation system clipboard while in editor visual mode |
+| <Ctrl-x> | Cut_to_OS_clipboard | Cut selection to operation system clipboard while in editor visual mode |
+| <Ctrl-p> | Paste_OS_clipboard_Content | Paste the operation system clipboard content to in the editor |
 
 
 ## Multi-Select Mode Keybindings

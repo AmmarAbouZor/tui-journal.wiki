@@ -25,6 +25,24 @@ Example:
 external_editor = "nvim"
 ```
 
+## Default Journal Priority
+
+Sets the default suggest priority when creating a new journal.
+
+Example:
+```toml
+default_journal_priority = 3
+```
+
+## Scroll Per Page
+
+Sets how many journals will be scrolled when using page up/down commands.
+
+Example:
+```toml
+scroll_per_page = 5  
+```
+
 ## Export Configuration
 
 Configure the export settings for exporting journal entries.
