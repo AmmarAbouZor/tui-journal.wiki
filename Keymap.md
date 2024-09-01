@@ -6,17 +6,17 @@ All keybindings can be accessed within the app by pressing the `?` key. Below ar
 
 | Key    | Command       | Description                               |
 |--------|---------------|-------------------------------------------|
-| Tab, <Ctrl-l> | cycle_focus_forward | Move focus to the next control |
-| Backtab, <Ctrl-h> | Cycle_focus_backward | Move focus to the previous control |
+| Tab, \\<Ctrl-l> | cycle_focus_forward | Move focus to the next control |
+| Backtab, \<Ctrl-h> | Cycle_focus_backward | Move focus to the previous control |
 | ? | Show_help | Show keybindings overview |
 | q | Exit | Exit the program |
-| Enter, <Ctrl-m> | Edit_journal_content | Start editing current journal entry content in built_in editor |
-| s , <Ctrl-s> | Save | Save changes on journal content |
-| <Ctrl-r> | Reload_all | Reload all entries |
-| y, <Ctrl-y> | Edit_in_external_editor | Edit current journal content in external editor |
-| <Ctrl-f> | Toggle_full_screen_mode | Maximize the currently selected view |
+| Enter, \<Ctrl-m> | Edit_journal_content | Start editing current journal entry content in built_in editor |
+| s , \<Ctrl-s> | Save | Save changes on journal content |
+| \<Ctrl-r> | Reload_all | Reload all entries |
+| y, \<Ctrl-y> | Edit_in_external_editor | Edit current journal content in external editor |
+| \<Ctrl-f> | Toggle_full_screen_mode | Maximize the currently selected view |
 | u | Undo | Undo the latest change on journals |
-| <Shift-u> | Redo | Redo the latest change on journals |
+| \<Shift-u> | Redo | Redo the latest change on journals |
 
 
 ## Journals List Keybindings
@@ -31,7 +31,7 @@ This keybindings are valid while the journals list is in focus
 | e | Edit_new_journal | Open entry dialog to edit the current journal entry|
 | d, delete | Delete_journal | Delete current journal entry if any |
 | f | Open_filter | Open filter popup for journals |
-| a, <Shift-f> | Fuzzy_find | Open fuzzy find popup for journals |
+| a, \<Shift-f> | Fuzzy_find | Open fuzzy find popup for journals |
 | x | Reset_filter | Reset the applied filter on journals |
 | v | Enter_multi_select | Enter multi select mode for journals when journals list is in focus |
 | > | Export_journal_content | Export current journal content |
@@ -53,17 +53,17 @@ The Editor in the TUI-Journal app has two modes:
 
 | Key    | Command       | Description                               |
 |--------|---------------|-------------------------------------------|
-| <Ctrl-v> | Copy_to_OS_clipboard | Copy selection to operation system clipboard while in editor visual mode |
-| <Ctrl-x> | Cut_to_OS_clipboard | Cut selection to operation system clipboard while in editor visual mode |
-| <Ctrl-p> | Paste_OS_clipboard_Content | Paste the operation system clipboard content to in the editor |
+| \<Ctrl-v> | Copy_to_OS_clipboard | Copy selection to operation system clipboard while in editor visual mode |
+| \<Ctrl-x> | Cut_to_OS_clipboard | Cut selection to operation system clipboard while in editor visual mode |
+| \<Ctrl-p> | Paste_OS_clipboard_Content | Paste the operation system clipboard content to in the editor |
 
 
 ## Multi-Select Mode Keybindings
 
 | Key    | Command       | Description                               |
 |--------|---------------|-------------------------------------------|
-| Esc, q, v, <Ctrl-c> | Leave_multi_select | Leave multi selection mode for journals and return to normal mode |
-| Space, Entrer, <Ctrl-m> | Toggle_selected| Toggle select for the  current journal |
+| Esc, q, v, \<Ctrl-c> | Leave_multi_select | Leave multi selection mode for journals and return to normal mode |
+| Space, Entrer, \<Ctrl-m> | Toggle_selected| Toggle select for the  current journal |
 | a | Select_all_journals | Select all journals |
 | x | Clear_selection | Clear journals selection |
 | i | Invert_selection | Invert journals selection |
