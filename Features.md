@@ -18,6 +18,8 @@ The TUI Journal app provides several features to help you write and manage your 
 
 1. **Multi-Select Mode:** Efficiently manage multiple journals at once using the multi-select mode, granting you control over various entries simultaneously.
 
+1. **History Management with Undo and Redo**: Effortlessly manage changes to your journal entries with undo and redo functionality. This feature allows you to easily revert or reapply modifications, providing flexibility and control over your editing process.
+
 1. **Built-in Editor Visual Mode:** Utilize Editor's Visual Mode for VIM-style text selection, copying, and deletion.
 
 1. **Export and Import Functionality:** Seamlessly export and import journals between different back-end files, enabling easy sharing and transfer of journal entries.

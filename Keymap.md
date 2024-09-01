@@ -15,6 +15,8 @@ All keybindings can be accessed within the app by pressing the `?` key. Below ar
 | <Ctrl-r> | Reload_all | Reload all entries |
 | y, <Ctrl-y> | Edit_in_external_editor | Edit current journal content in external editor |
 | <Ctrl-f> | Toggle_full_screen_mode | Maximize the currently selected view |
+| u | Undo | Undo the latest change on journals |
+| <Shift-u> | Redo | Redo the latest change on journals |
 
 
 ## Journals List Keybindings
@@ -29,7 +31,7 @@ This keybindings are valid while the journals list is in focus
 | e | Edit_new_journal | Open entry dialog to edit the current journal entry|
 | d, delete | Delete_journal | Delete current journal entry if any |
 | f | Open_filter | Open filter popup for journals |
-| u | Fuzzy_find | Open fuzzy find popup for journals |
+| a, <Shift-f> | Fuzzy_find | Open fuzzy find popup for journals |
 | x | Reset_filter | Reset the applied filter on journals |
 | v | Enter_multi_select | Enter multi select mode for journals when journals list is in focus |
 | > | Export_journal_content | Export current journal content |
